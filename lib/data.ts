@@ -48,7 +48,7 @@ export const capabilities: Capability[] = [
 ];
 
 export type Tier = {
-  id: "bronce" | "plata" | "oro";
+  id: "esencial" | "profesional" | "integral";
   name: string;
   price: string;
   glow: "glow-blue" | "glow-cyan" | "glow-gold";
@@ -56,44 +56,146 @@ export type Tier = {
   features: string[];
 };
 
-export const tiers: Tier[] = [
+export type ServiceCategory = {
+  id: "web" | "uiux" | "brand";
+  label: string;
+  tiers: Tier[];
+};
+
+export const serviceCategories: ServiceCategory[] = [
   {
-    id: "bronce",
-    name: "Fundación",
-    price: "Desde USD 900",
-    glow: "glow-blue",
-    tagline: "Presencia digital sólida para negocios que inician su transformación online.",
-    features: [
-      "Sitio corporativo de hasta 5 secciones",
-      "Diseño responsivo mobile-first",
-      "SEO on-page básico y schema markup",
-      "Formulario de contacto e integración analítica",
+    id: "web",
+    label: "Desarrollo Web",
+    tiers: [
+      {
+        id: "esencial",
+        name: "Esencial",
+        price: "Desde USD 450",
+        glow: "glow-blue",
+        tagline: "Landing o sitio pequeño, listo para lanzar en 2 semanas.",
+        features: [
+          "Landing page o sitio de hasta 3 secciones",
+          "Diseño responsivo mobile-first",
+          "Formulario de contacto integrado",
+          "SEO técnico básico",
+        ],
+      },
+      {
+        id: "profesional",
+        name: "Profesional",
+        price: "Desde USD 950",
+        glow: "glow-cyan",
+        tagline: "Sitio corporativo completo o aplicación pequeña con lógica de negocio real.",
+        features: [
+          "Sitio corporativo de hasta 6 secciones o app web sencilla",
+          "Integración con CMS headless o backend propio",
+          "SEO on-page y schema markup",
+          "Analítica configurada (GA4)",
+        ],
+      },
+      {
+        id: "integral",
+        name: "Integral",
+        price: "Desde USD 2,200",
+        glow: "glow-gold",
+        tagline: "Aplicación web a medida con arquitectura escalable.",
+        features: [
+          "Aplicación web a medida (React / Next.js)",
+          "Panel de administración de contenido",
+          "Integración con APIs o ERP existentes",
+          "Optimización de Core Web Vitals",
+        ],
+      },
     ],
   },
   {
-    id: "plata",
-    name: "Escala",
-    price: "Desde USD 2,200",
-    glow: "glow-cyan",
-    tagline: "Para equipos que necesitan un producto digital con lógica de negocio real.",
-    features: [
-      "Aplicación web a medida (React / Next.js)",
-      "Sistema de diseño en Figma documentado",
-      "Integración con CMS headless o backend propio",
-      "Panel de administración de contenido",
+    id: "uiux",
+    label: "Diseño UI/UX",
+    tiers: [
+      {
+        id: "esencial",
+        name: "Esencial",
+        price: "Desde USD 380",
+        glow: "glow-blue",
+        tagline: "Rediseño enfocado de un flujo o pantalla clave que ya sabes que está fallando.",
+        features: [
+          "Auditoría UX de un flujo específico",
+          "Rediseño de alta fidelidad en Figma",
+          "Guía de estilos básica",
+          "Una ronda de ajustes",
+        ],
+      },
+      {
+        id: "profesional",
+        name: "Profesional",
+        price: "Desde USD 900",
+        glow: "glow-cyan",
+        tagline: "Sistema de diseño documentado para un producto digital completo.",
+        features: [
+          "Investigación con usuarios reales",
+          "Arquitectura de flujos completa",
+          "Prototipo interactivo de alta fidelidad",
+          "Sistema de componentes documentado",
+        ],
+      },
+      {
+        id: "integral",
+        name: "Integral",
+        price: "Desde USD 1,900",
+        glow: "glow-gold",
+        tagline: "Producto digital completo: investigación, diseño y validación con usuarios.",
+        features: [
+          "Investigación cualitativa y pruebas de usabilidad",
+          "Sistema de diseño escalable (tokens, componentes)",
+          "Prototipo navegable completo",
+          "Acompañamiento durante el desarrollo",
+        ],
+      },
     ],
   },
   {
-    id: "oro",
-    name: "Autoridad",
-    price: "Desde USD 4,800",
-    glow: "glow-gold",
-    tagline: "Consultoría integral: producto, marca y contenido bajo una sola estrategia.",
-    features: [
-      "Arquitectura de producto full-stack",
-      "Sistema de marca completo + producción audiovisual",
-      "Estrategia de SEO técnico y de contenido",
-      "Acompañamiento continuo mensual",
+    id: "brand",
+    label: "Marca & Video",
+    tiers: [
+      {
+        id: "esencial",
+        name: "Esencial",
+        price: "Desde USD 280",
+        glow: "glow-blue",
+        tagline: "Identidad visual básica para lanzar tu marca con una imagen coherente.",
+        features: [
+          "Logotipo y variaciones",
+          "Paleta de color y tipografía",
+          "Manual de marca simplificado (PDF)",
+          "Plantillas para redes sociales (5)",
+        ],
+      },
+      {
+        id: "profesional",
+        name: "Profesional",
+        price: "Desde USD 650",
+        glow: "glow-cyan",
+        tagline: "Sistema de marca completo, listo para escalar a cualquier canal.",
+        features: [
+          "Sistema de marca completo (logo, íconos, fotografía)",
+          "Manual de marca extendido",
+          "Plantillas editables para redes y presentaciones",
+          "Aplicación en papelería digital",
+        ],
+      },
+      {
+        id: "integral",
+        name: "Integral",
+        price: "Desde USD 1,600",
+        glow: "glow-gold",
+        tagline: "Marca y producción audiovisual: una narrativa coherente en cada formato.",
+        features: [
+          "Sistema de marca completo",
+          "Video institucional o pieza de lanzamiento (hasta 60s)",
+          "Producción fotográfica de producto o marca",
+          "Guion, animación y postproducción",
+        ],
+      },
     ],
   },
 ];
