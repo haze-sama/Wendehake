@@ -56,9 +56,6 @@ export default function Capabilities() {
                 <p className="mt-3 flex-1 text-sm leading-relaxed text-mist">
                   {cap.summary}
                 </p>
-                <span className="mt-5 text-sm font-semibold text-neo-cyan">
-                  {cap.metric}
-                </span>
               </div>
             </GlassCard>
           ))}
@@ -73,9 +70,6 @@ export default function Capabilities() {
             </div>
             <h3 className="font-display text-2xl text-white">{active.title}</h3>
             <p className="mt-4 text-sm leading-relaxed text-mist">{active.detail}</p>
-            <div className="mt-5 inline-block rounded-full bg-white/5 px-4 py-1.5 text-sm font-semibold text-neo-cyan">
-              {active.metric}
-            </div>
           </div>
         )}
       </Modal>

@@ -10,8 +10,7 @@ export default function Footer() {
         <p className="font-display text-lg text-white">Victor Wendehake</p>
         <p className="max-w-md text-sm text-mist">
           Consultoría independiente en ingeniería web, diseño de producto y
-          contenido de marca — con base en Bogotá, trabajando con clientes en
-          toda la región.
+          contenido de marca, con base en Bogotá.
         </p>
         <div className="flex gap-6 text-sm text-mist">
           {socials.map((s) => (
