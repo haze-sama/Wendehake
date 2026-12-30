@@ -59,10 +59,10 @@ export default function Hero() {
             Inicia un proyecto
           </a>
           <a
-            href="#portafolio"
+            href="#servicios"
             className="rounded-full border border-white/20 px-7 py-3.5 font-semibold text-white transition hover:border-white/40"
           >
-            Ver portafolio
+            Ver servicios
           </a>
         </motion.div>
       </motion.div>

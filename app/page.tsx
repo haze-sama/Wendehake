@@ -4,9 +4,7 @@ import Footer from "@/components/Footer";
 import Hero from "./sections/Hero";
 import Capabilities from "./sections/Capabilities";
 import Services from "./sections/Services";
-import Portfolio from "./sections/Portfolio";
 import Blog from "./sections/Blog";
-import SocialProof from "./sections/SocialProof";
 import Contact from "./sections/Contact";
 
 export default function Home() {
@@ -18,9 +16,7 @@ export default function Home() {
         <Hero />
         <Capabilities />
         <Services />
-        <Portfolio />
         <Blog />
-        <SocialProof />
         <Contact />
       </main>
       <Footer />
