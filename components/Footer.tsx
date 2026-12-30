@@ -1,5 +1,3 @@
-const socials = ["LinkedIn", "Instagram", "Behance", "GitHub"];
-
 export default function Footer() {
   return (
     <footer className="relative border-t border-white/10 py-14">
@@ -13,11 +11,14 @@ export default function Footer() {
           contenido de marca, con base en Bogotá.
         </p>
         <div className="flex gap-6 text-sm text-mist">
-          {socials.map((s) => (
-            <a key={s} href="#" className="transition hover:text-neo-cyan">
-              {s}
-            </a>
-          ))}
+          <a
+            href="https://github.com/haze-sama"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="transition hover:text-neo-cyan"
+          >
+            GitHub
+          </a>
         </div>
         <p className="text-xs text-mist/60">
           © {new Date().getFullYear()} Victor Wendehake. Todos los derechos

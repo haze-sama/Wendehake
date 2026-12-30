@@ -4,7 +4,6 @@ import Footer from "@/components/Footer";
 import Hero from "./sections/Hero";
 import Capabilities from "./sections/Capabilities";
 import Services from "./sections/Services";
-import Blog from "./sections/Blog";
 import Contact from "./sections/Contact";
 
 export default function Home() {
@@ -16,7 +15,6 @@ export default function Home() {
         <Hero />
         <Capabilities />
         <Services />
-        <Blog />
         <Contact />
       </main>
       <Footer />
