@@ -127,8 +127,7 @@ export default function Contact() {
           <h2 className="section-heading">Recibe tu briefing a la medida</h2>
           <p className="mt-4 text-mist">
             Responde estas preguntas y te preparo un documento con el alcance,
-            las fases y el presupuesto exacto para tu proyecto — sin
-            compromiso.
+            las fases y un presupuesto estimado, sin compromiso.
           </p>
         </motion.div>
 
@@ -426,10 +425,10 @@ export default function Contact() {
 
       <Modal open={done} onClose={() => setDone(false)}>
         <div className="text-center">
-          <h3 className="font-display text-2xl text-white">Briefing en camino</h3>
+          <h3 className="font-display text-2xl text-white">Briefing recibido</h3>
           <p className="mt-3 text-sm text-mist">
-            Preparé tu documento con el alcance, las fases y el presupuesto
-            detallado. Lo recibirás por email en las próximas horas.
+            Recibí tus respuestas y preparé un documento con el alcance y las
+            fases. Lo reviso y te escribo al correo que dejaste.
           </p>
           <a
             href="/dashboard/login"

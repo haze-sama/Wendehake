@@ -12,7 +12,7 @@ export const capabilities: Capability[] = [
     id: "web",
     title: "Ingeniería Web de Alto Rendimiento",
     summary:
-      "Arquitecturas React y Next.js construidas para escalar: carga sub-segundo, SEO técnico de nivel empresarial y una base de código que tu equipo puede mantener durante años.",
+      "Sitios en React y Next.js con SEO técnico básico, versión móvil y código ordenado para que se pueda mantener.",
     detail:
       "Cada proyecto parte de una auditoría de arquitectura de la información antes de escribir una sola línea de código. Trabajo con renderizado híbrido (SSR/SSG), integración de CMS headless y despliegue continuo, priorizando Core Web Vitals como métrica de negocio, no como checklist técnico.",
     image:
@@ -23,7 +23,7 @@ export const capabilities: Capability[] = [
     id: "uiux",
     title: "Diseño de Producto e Interacción",
     summary:
-      "Sistemas de diseño en Figma que traducen la estrategia de negocio en interfaces intuitivas, validadas con investigación de usuarios reales, no con suposiciones.",
+      "Sistemas de diseño en Figma que traducen la estrategia de negocio en interfaces claras y fáciles de usar.",
     detail:
       "El proceso incluye investigación cualitativa, arquitectura de flujos, prototipado de alta fidelidad y pruebas de usabilidad iterativas. El entregable no es una pantalla bonita: es un sistema de componentes documentado que reduce la fricción de decisión en cada punto de contacto.",
     image:
@@ -36,7 +36,7 @@ export const capabilities: Capability[] = [
     summary:
       "Sistemas de marca y piezas audiovisuales que sostienen una narrativa coherente en cada canal, desde el logotipo hasta el video institucional.",
     detail:
-      "Defino la identidad visual completa —tipografía, paleta, sistema de íconos y tono fotográfico— y la extiendo a piezas de video y contenido social, garantizando que la marca se reconozca en tres segundos, sin importar el formato.",
+      "Defino la identidad visual completa —tipografía, paleta, sistema de íconos y tono fotográfico— y la extiendo a piezas de video y contenido social, para que la marca se reconozca en cualquier formato.",
     image:
       "https://images.unsplash.com/photo-1611162617263-4ec3060a058e?auto=format&fit=crop&w=1400&q=80",
     alt: "Mesa de edición de video profesional con paneles de color y una línea de tiempo",
@@ -193,52 +193,5 @@ export const serviceCategories: ServiceCategory[] = [
         ],
       },
     ],
-  },
-];
-
-export type BlogPost = {
-  id: string;
-  title: string;
-  summary: string;
-  image: string;
-  date: string;
-};
-
-export const blogPosts: BlogPost[] = [
-  {
-    id: "post-1",
-    title: "Por qué el rendimiento web ya es una métrica de negocio",
-    summary:
-      "Cómo Core Web Vitals impacta directamente la tasa de conversión y el posicionamiento orgánico.",
-    image:
-      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80",
-    date: "Ago 2026",
-  },
-  {
-    id: "post-2",
-    title: "Diseñar sistemas, no pantallas",
-    summary:
-      "La diferencia entre un mockup bonito y un sistema de diseño que escala con tu producto.",
-    image:
-      "https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=900&q=80",
-    date: "Jul 2026",
-  },
-  {
-    id: "post-3",
-    title: "SEO técnico para equipos sin equipo de SEO",
-    summary:
-      "Fundamentos accionables para que cualquier producto digital sea encontrado por su audiencia correcta.",
-    image:
-      "https://images.unsplash.com/photo-1571171637578-41bc2dd41cd2?auto=format&fit=crop&w=900&q=80",
-    date: "Jun 2026",
-  },
-  {
-    id: "post-4",
-    title: "El costo real de una mala primera impresión digital",
-    summary:
-      "Datos sobre cómo la percepción visual afecta la confianza de un comprador B2B en los primeros 3 segundos.",
-    image:
-      "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=900&q=80",
-    date: "May 2026",
   },
 ];

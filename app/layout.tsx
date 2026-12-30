@@ -15,10 +15,10 @@ const body = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://haze-sama.com"),
+  metadataBase: new URL("https://wendehake.vercel.app"),
   title: "Victor Wendehake | Ingeniería Digital, Diseño de Producto y Estrategia de Marca",
   description:
-    "Consultoría independiente de alto nivel en desarrollo web, diseño UI/UX y producción visual para empresas que compiten en mercados exigentes.",
+    "Victor Wendehake, desarrollador web en Bogotá. Desarrollo web, diseño UI/UX y producción visual.",
   keywords: [
     "desarrollo web bogota",
     "consultor UI UX",
@@ -29,10 +29,10 @@ export const metadata: Metadata = {
   authors: [{ name: "Victor Wendehake" }],
   openGraph: {
     type: "website",
-    url: "https://haze-sama.com",
+    url: "https://wendehake.vercel.app",
     title: "Victor Wendehake | Ingeniería Digital y Diseño de Producto",
     description:
-      "Soluciones digitales de arquitectura, diseño y contenido para marcas que exigen resultados medibles.",
+      "Desarrollo web, diseño UI/UX y producción visual desde Bogotá.",
     images: [
       "https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=1200&q=80",
     ],

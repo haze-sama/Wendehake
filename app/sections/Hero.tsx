@@ -50,9 +50,8 @@ export default function Hero() {
           </span>
         </motion.h1>
         <motion.p variants={item} className="mx-auto mt-7 max-w-2xl text-lg text-mist sm:text-xl">
-          Diseño y desarrollo sitios y productos digitales para empresas que
-          necesitan resultados medibles: ingeniería web, diseño de interacción
-          y una identidad visual que sostiene la confianza de tu audiencia.
+          Diseño y desarrollo sitios y productos digitales: ingeniería web,
+          diseño de interacción e identidad visual.
         </motion.p>
         <motion.div variants={item} className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
           <a href="#contacto" className="glow-btn">
